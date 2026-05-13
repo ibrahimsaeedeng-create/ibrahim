@@ -1,0 +1,1 @@
+import{j as m}from"./index-ZPZB1YI8.js";import{b as o}from"./button-BETBEyPv.js";function a({className:r,...e}){return m.jsx("div",{className:o("animate-pulse rounded-md bg-primary/10",r),...e})}export{a as S};
